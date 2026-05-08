@@ -1,0 +1,18 @@
+2026-05-08 16:21:03.875 | INFO     | backend.api.routes:extract_document:28 - File uploaded: aadhra card.jpg
+2026-05-08 16:21:03.884 | ERROR    | backend.api.routes:extract_document:55 - [Errno 2] No such file or directory: 'backend/templates/aadhaar.json'
+2026-05-08 16:22:21.625 | INFO     | backend.api.routes:extract_document:28 - File uploaded: aadhra card.jpg
+2026-05-08 16:22:21.661 | ERROR    | backend.api.routes:extract_document:55 - [Errno 2] No such file or directory: 'backend/templates/aadhaar.json'
+2026-05-08 16:42:25.499 | INFO     | backend.api.routes:extract_document:28 - File uploaded: aadhra card.jpg
+2026-05-08 16:42:25.499 | ERROR    | backend.api.routes:extract_document:55 - [Errno 2] No such file or directory: 'backend/templates/aadhaar.json'
+2026-05-08 16:46:32.737 | INFO     | backend.api.routes:extract_document:28 - File uploaded: aadhra card.jpg
+2026-05-08 16:46:33.339 | ERROR    | backend.api.routes:extract_document:55 - tesseract is not installed or it's not in your PATH. See README file for more information.
+2026-05-08 17:04:21.239 | INFO     | backend.api.routes:extract_document:28 - File uploaded: driving_l.jpg
+2026-05-08 17:04:21.248 | ERROR    | backend.api.routes:extract_document:55 - [Errno 2] No such file or directory: 'backend/templates/driving_licence.json'
+2026-05-08 17:06:22.321 | INFO     | backend.api.routes:extract_document:28 - File uploaded: driving_l.jpg
+2026-05-08 17:06:23.831 | INFO     | backend.api.routes:extract_document:46 - Extraction completed successfully
+2026-05-08 17:06:56.338 | INFO     | backend.api.routes:extract_document:28 - File uploaded: aadhra card.jpg
+2026-05-08 17:06:56.617 | INFO     | backend.api.routes:extract_document:46 - Extraction completed successfully
+2026-05-08 17:10:39.036 | INFO     | backend.api.routes:extract_document:28 - File uploaded: Screenshot 2026-05-08 171019.png
+2026-05-08 17:10:39.498 | INFO     | backend.api.routes:extract_document:46 - Extraction completed successfully
+2026-05-08 17:12:45.700 | INFO     | backend.api.routes:extract_document:28 - File uploaded: Screenshot 2026-05-08 171220.png
+2026-05-08 17:12:46.181 | INFO     | backend.api.routes:extract_document:46 - Extraction completed successfully
